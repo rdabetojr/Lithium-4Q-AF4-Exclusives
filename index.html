@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fill in the Lyrics — AF4 EXCLUSIVES</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <video autoplay muted loop playsinline id="bgvid">
+<source src="images\twilight-forest-pixel-moewalls-com.mp4" type="video/mp4">
+  </video>
+
+  <div class="content">
+    <h1 class="title">Lyric Hunter</h1>
+    <p class="subtitle">AF4 Exclusives</p>
+  </div>
+
+<div id="home-screen" class="home">
+  <input type="text" id="username" placeholder="Enter Username..." required>
+  <p id="error-msg"></p>
+
+  <div id="welcome-back">
+  <p class="welcome-text">Hello, <span id="existing-username"></span>!</p>
+  </div>
+
+  <p class="subtitle">Greetings! Welcome to our game, Lyric Hunter by AF4 - Exclusives. Get ready to test your music knowledge and have fun guessing your favorite lyrics from both local Filipino and international songs! Your goal is to guess the correct lyrics for the song and earn as many points as possible. Enjoy and have fun!</p>
+
+  <button id="start-btn">START GAME!</button>
+  <button id="about-btn">TUTORIAL</button>
+  </div>
+
+  <div id="about-screen" class="about">
+
+  <h2>🎵 How to Play: Lyric Hunter by AF4 - EXCLUSIVES 🎵</h2>
+
+  <h3>
+  1. Firstly, input your username; it must meet the requirements (at least 8 characters and include a letter, a number, and a special character), then click START!<br><br>
+
+  2. Read each lyric carefully and look for the missing word in the line.<br><br>
+
+  3. Choose the answer you think correctly completes the lyric from the given options.<br><br>
+
+  4. Be careful with your choice, because every wrong answer will deduct points from your score.<br><br>
+
+  5. Try your best to get as many correct answers as possible to earn a higher score.<br><br>
+
+  6. Continue playing until you finish all the questions from both local Filipino and international songs.<br><br>
+
+  7. At the end of the game, your total correct answers and final score will be shown.<br><br>
+
+  🎶Tip: Take your time and think carefully before answering to get the best score and enjoy the music!
+  </h3>
+
+  <button id="back-btn">BACK</button>
+  </div>
+
+
+  <div class="app">
+    <h1>Greetings</h1>
+        <div class="quiz">
+            <h2 id="question">Question input here</h2>
+            <div id="answer-btn">
+                <button class="btn">Answer1</button>
+                <button class="btn">Answer2</button>
+                <button class="btn">Answer3</button>
+                <button class="btn">Answer4</button>
+            </div>
+            <button id="next-btn">NEXT</button>
+        </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
